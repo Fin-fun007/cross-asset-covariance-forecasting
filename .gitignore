@@ -1,0 +1,22 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw market data and local snapshots
+/data/
+/cross_asset_prices.csv
+/cross_asset_returns.csv

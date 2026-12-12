@@ -1,0 +1,5 @@
+asset_relative_to_SPY,full_sample,other_days,stress_days,stress_minus_other
+TLT,0.095,0.119,-0.009,-0.128
+GLD,0.182,0.162,0.056,-0.106
+DBC,0.137,0.071,0.268,0.197
+VNQ,0.642,0.554,0.530,-0.024

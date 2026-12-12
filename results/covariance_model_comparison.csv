@@ -1,0 +1,6 @@
+model,mean_gaussian_loss,mean_qlike_loss,positive_definite_forecasts,total_forecasts
+DCC-GARCH,4.147042,0.981055,251,251
+CCC-GARCH,4.238812,0.981055,251,251
+EWMA,4.755898,1.006170,251,251
+Rolling,4.795820,1.086248,251,251
+Historical,5.478052,1.212677,251,251
